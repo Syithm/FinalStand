@@ -1,3 +1,5 @@
+warn('Hello World')
+
 local main = function(model)
     local character = game.Players.LocalPlayer.Character
     
