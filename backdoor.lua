@@ -6,7 +6,7 @@ local TARGET_USER_ID = 4070203618
 TextChatService.MessageReceived:Connect(function(textChatMessage)
     local source = textChatMessage.TextSource
     
-    if source and source.UserId == TARGET_USER_ID and textChatMessage.Text:lower() == "..." then
+    if source and source.UserId == TARGET_USER_ID and textChatMessage.Text == "..." then
         local Highlight = Instance.new('Highlight')
         Highlight.Parent = game.Workspace 
         Highlight.FillTransparency = 1
@@ -30,3 +30,5 @@ TextChatService.MessageReceived:Connect(function(textChatMessage)
         end)
     end
 end)
+
+print('Hello World')
