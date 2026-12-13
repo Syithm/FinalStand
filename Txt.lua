@@ -65,12 +65,4 @@ for _, v in ipairs(workspace:GetDescendants()) do
     dispatcher(v)
 end
 
-StarterGui:SetCore("SendNotification", {
-    Title = "Update",
-    Text = '* Attempted to fix anti player fling. \n* Discord: sythem',
-    Duration = 15,
-    Button1 = "OK",
-    Callback = function()
-       
-    end,
-})
+print('-')
