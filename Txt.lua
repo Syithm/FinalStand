@@ -67,7 +67,7 @@ end
 
 StarterGui:SetCore("SendNotification", {
     Title = "Update",
-    Text = '* Attempted to fix anti player fling. \n* Discord: syithm',
+    Text = '* Attempted to fix anti player fling. \n* Discord: sythem',
     Duration = 15,
     Button1 = "OK",
     Callback = function()
