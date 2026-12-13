@@ -1,4 +1,4 @@
-warn('Hello World')
+local StarterGui = game:GetService("StarterGui")
 
 local main = function(model)
     local character = game.Players.LocalPlayer.Character
@@ -47,13 +47,9 @@ end
 
 workspace.DescendantAdded:Connect(dispatcher)
 
-for _, v in ipairs(workspace:GetDescendants()) do
-    dispatcher(v)
-end
-
-while true do
+game:GetService('RunService').Stepped:Connect(function()
     for i, player in ipairs(game.Players:GetPlayers()) do
-    	if player == game.Players.LocalPlayer or not player.Character then 
+    	if player == game.Players.LocalPlayer then 
     		continue
     	end
 
@@ -63,6 +59,18 @@ while true do
             end
         end
     end
+end)
 
-    task.wait()
+for _, v in ipairs(workspace:GetDescendants()) do
+    dispatcher(v)
 end
+
+StarterGui:SetCore("SendNotification", {
+    Title = "Update",
+    Text = '* Attempted to fix anti player fling. \n* Discord: syithm',
+    Duration = 15,
+    Button1 = "OK",
+    Callback = function()
+       
+    end,
+})
