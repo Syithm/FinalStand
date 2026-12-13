@@ -1,4 +1,8 @@
-local StarterGui = game:GetService("StarterGui")
+if singleton then 
+    warn('singleton event triggered')
+
+    return
+end
 
 local main = function(model)
     local character = game.Players.LocalPlayer.Character
@@ -66,3 +70,5 @@ for _, v in ipairs(workspace:GetDescendants()) do
 end
 
 print('-')
+
+getgenv().singleton = true
