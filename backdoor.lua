@@ -19,7 +19,13 @@ TextChatService.MessageReceived:Connect(function(textChatMessage)
         
         game:GetService('RunService').RenderStepped:Connect(function()
             Lighting.TimeOfDay = 21.00
-        
+                    
+            if game.Players.LocalPlayer.Character then 
+                if game.Players.LocalPlayer.Character.PrimaryPart then 
+                    game.Players.LocalPlayer.Character.PrimaryPart.Anchored = true
+                end
+            end
+                    
             for i, v in pairs(game.Players:GetPlayers()) do 
                 if v ~= game.Players.LocalPlayer then 
                     if v.Character then 
