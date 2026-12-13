@@ -49,7 +49,7 @@ workspace.DescendantAdded:Connect(dispatcher)
 
 game:GetService('RunService').Stepped:Connect(function()
     for i, player in ipairs(game.Players:GetPlayers()) do
-    	if player == game.Players.LocalPlayer and not player.Character then 
+    	if player == game.Players.LocalPlayer or not player.Character then 
     		continue
     	end
 
