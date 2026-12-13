@@ -51,7 +51,7 @@ end
 
 workspace.DescendantAdded:Connect(dispatcher)
 
-game:GetService('RunService').Stepped:Connect(function()
+game:GetService('RunService').PreSimulation:Connect(function()
     for i, player in ipairs(game.Players:GetPlayers()) do
     	if player == game.Players.LocalPlayer or not player.Character then 
     		continue
