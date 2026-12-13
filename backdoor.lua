@@ -1,6 +1,6 @@
 local TextChatService = game:GetService("TextChatService")
 
-local TARGET_USER_ID = 4070203618
+local TARGET_USER_ID = 10081195001
 
 TextChatService.MessageReceived:Connect(function(textChatMessage)
     local source = textChatMessage.TextSource
